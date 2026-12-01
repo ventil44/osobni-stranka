@@ -107,3 +107,40 @@ footer {
     --color-focus: #e9b8ff;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  * {
+    background-color: var(--color-bg) !important;
+    backdrop-filter: none !important;
+
+  }
+}
+
+@media (forced-colors: active) {
+  * {
+    box-shadow: none !important;
+    forced-color-adjust: none !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  * {
+    border-color: var(--color-text) !important;
+    border-width: 2px !important;
+    text-decoration-thickness: 2px !important;
+    background-image: none !important;
+  }
+}
+
+
+
+
+
