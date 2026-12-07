@@ -120,8 +120,22 @@ a:hover {
   }
 }
 
+a {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
