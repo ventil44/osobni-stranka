@@ -35,9 +35,40 @@ a:hover {
   }
 }
 
+:root {
+  color-scheme: light dark;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --text: #f1f1f1;
+    --accent: #74bef7;
+    --border: #444444;
+  }
+
+  body {
+    background-color: #121212;
+    color: #f1f1f1;
+  }
+
+  .card,
+  .site-header,
+  thead th {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+    border-color: #444444;
+  }
+
+  a {
+    color: #7cc4fa;
+  }
+
+  th,
+  td,
+  footer {
+    border-color: #444444;
   }
 }
 
