@@ -73,7 +73,51 @@ a:hover {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  body {
+    background-color: #ffffff;
+    background-image: none !important;
+    color: #000000;
+  }
+
+  .card,
+  .site-header,
+  nav a,
+  th,
+  td {
+    background-color: #ffffff;
+    background-image: none !important;
+    color: #000000;
+    border: 2px solid #000000;
+  }
+
+  a {
+    color: #0000cc;
+    text-decoration: underline !important;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  body {
+    background-color: #000000;
+    background-image: none !important;
+    color: #ffffff;
+  }
+
+  .card,
+  .site-header,
+  nav a,
+  th,
+  td {
+    background-color: #000000;
+    background-image: none !important;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+  }
+
+  a {
+    color: #80d4ff;
+    text-decoration: underline !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
