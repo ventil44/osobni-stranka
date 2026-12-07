@@ -1,0 +1,58 @@
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+a:hover {
+  color: #8ab4f8;
+}
+
+@media (min-width: 40em) {
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 60em) {
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  #projekty-nadpis {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 80em) {
+  body {
+    max-width: 72rem;
+    margin-inline: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* TODO */
+  }
+}
+
+@media (prefers-contrast: more) {
+  /* TODO */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* TODO */
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
+@media (forced-colors: active) {
+  /* TODO */
+}
