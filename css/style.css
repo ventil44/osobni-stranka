@@ -37,6 +37,11 @@ a:hover {
 
 :root {
   color-scheme: light dark;
+  --link: #66a3ff;
+}
+
+a {
+  color: var(--link);
 }
 
 @media (prefers-color-scheme: dark) {
