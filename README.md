@@ -1,6 +1,12 @@
 # Osobní stránka
 
-Osobní webová stranka
+Jednoduchá osobní stránka vytvořená S s důrazem na přístupnost podle standardu WCAG 2.2 (úroveň AA) a správný pracovní postup v Gitu.
+
+## Živá verze webu
+
+Stránka je nasazena na GitHub Pages: **[https://ventil44.github.io/osobni-stranka/](https://ventil44.github.io/osobni-stranka/)**
+
+Podrobný audit přístupnosti a přehled splněných kritérií najdete v souboru [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
 
 ## Media rules
 
