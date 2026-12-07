@@ -158,5 +158,29 @@ a {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    background-color: Canvas;
+    color: CanvasText;
+  }
+
+  .card,
+  .site-header,
+  nav a,
+  th,
+  td {
+    background-color: Canvas;
+    color: CanvasText;
+    box-shadow: none !important;
+    border: 2px solid ButtonBorder;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible,
+  .skip-link:focus {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
 }
