@@ -37,15 +37,11 @@ a:hover {
 
 :root {
   color-scheme: light dark;
-<<<<<<< HEAD
-  --link: #66a3ff;
+  --link: #004499;
 }
 
 a {
   color: var(--link);
-=======
-  --link: #e67e22;
->>>>>>> feature/barvy-b
 }
 
 @media (prefers-color-scheme: dark) {
