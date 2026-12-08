@@ -1,3 +1,20 @@
+.skip-link {
+  position: static;
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 0.0625rem solid var(--barva-hranice);
+  border-radius: 0.4rem;
+  background: var(--barva-pozadi);
+  color: var(--barva-odkaz);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.skip-link:hover {
+  text-decoration: underline;
+}
+
 body {
   max-width: 72rem;
   margin-inline: auto;
